@@ -1,0 +1,26 @@
+name: SangeetBox
+options:
+  bundleIdPrefix: com.sandesholi
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  SangeetBox:
+    type: application
+    platform: iOS
+    sources:
+      - path: SangeetBox
+        excludes:
+          - Config/Secrets.plist.example
+    info:
+      path: SangeetBox/Info.plist
+      properties:
+        UIBackgroundModes:
+          - audio
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sandesholi.sangeetbox
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        DEVELOPMENT_TEAM: W2642L6JDT
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
